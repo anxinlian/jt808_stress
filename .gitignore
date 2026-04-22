@@ -1,0 +1,19 @@
+# Build outputs
+/bin/
+/dist/
+*.exe
+*.out
+*.test
+
+# Go cache artifacts
+*.coverprofile
+coverage.out
+
+# Runtime reports and logs
+/reports/
+*.log
+
+# IDE and OS files
+.DS_Store
+.idea/
+.vscode/
