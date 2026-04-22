@@ -90,12 +90,10 @@ app端：
 
 #### 演示地址
 
-```
-账号：cctest
-密码：abcd.1234
-电脑访问：https://iov.xlhd.cloud/
-手机访问：可以在苹果AppStore、安卓各大应用商店、微信小程序搜索“安心联“安装/打开
-```
+- 账号：cctest
+- 密码：abcd.1234
+- 电脑访问：https://iov.xlhd.cloud/
+- 手机访问：可以在苹果AppStore、安卓各大应用商店、微信小程序搜索“安心联“安装/打开
 
 #### 联系方式
 ![图片](image/wechat.jpg)
